@@ -43,9 +43,9 @@ export type NanoGptServiceTier = "auto" | "default" | "flex" | "priority";
 export const NANO_GPT_SERVICE_TIER: NanoGptServiceTier = "flex";
 
 export const NANO_GPT_MODELS = {
-	geminiHydrogen: nanoGptModel({
-		submodel: "google/gemini-4-hydrogen",
-		label: "Gemini 4 Hydrogen",
+	geminiHelium: nanoGptModel({
+		submodel: "google/gemini-4-helium",
+		label: "Gemini 4 Helium",
 	}),
 	qwenMaxThinking: nanoGptModel({
 		submodel: "qwen3.8-max:thinking",

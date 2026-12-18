@@ -12,7 +12,7 @@ An Astro (SSR) + React 19 web application for translating web novels (Wuxia/Xian
   - **Google Gemini:** `gemini-3.8-flash` (`google_flash`, default)
   - **Anthropic:** `claude-opus-5-5` (`anthropic`)
   - **DeepSeek:** `deepseek-v4-pro` (`deepseek`), `deepseek-flash` (`deepseek_flash`)
-  - **Nano GPT:** `google/gemini-4-hydrogen`, `qwen3.8-max:thinking`, `google/gemini-4-argon`
+  - **Nano GPT:** `google/gemini-4-helium`, `qwen3.8-max:thinking`, `google/gemini-4-argon`
 - **Chapter Scraping & Direct Mode:**
   - Scrapes chapter URLs using **Jina Reader** (`https://r.jina.ai`, default) or **Firecrawl**.
   - Supports **Direct Translate** mode for raw pasted text without scraping.
